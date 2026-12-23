@@ -1,10 +1,10 @@
 const base = "https://cdn.21st.dev/assets/localized/";
 
 const files = [
-  "4a5d625e1432b674a463e803e9fe672f362ad7b1b267b16c8bb0793a5c81747d",
-  "75561b1340c3d6965831289a69c3b61286af703f407eda10f5c21201f54586a7",
-  "89112484e2896a033a8e70574c9187cd06bb596347e408d57f7a6f7cbf8513f7",
-  "0a5524b3d86b18bb2252a030e513f1836e329cd1ea2af1cdeebc4c4ceee25776",
+  "/images/black-tee-front.png",
+  "/images/jacket.png",
+  "/images/shirt.png",
+  "/images/jack.jfif",
   "609299a751113424116d1812f636c090f49259456793d3947c96955f6bd8b152",
   "cc419b75c885493bf18607f38d1d704171fe78924a4eb535703cf70c038f3ef8",
   "a12bfa21097bab0e1c2498a16749eec73b490305c50cfe2b438512db3cac3176",
@@ -16,8 +16,9 @@ const files = [
 
 const bannerData = files.map((file, index) => ({
   id: index + 1,
-  src: `${base}${file}.jpg`,
-  alt: `Illustration ${index + 1} by AarzooAly`,
+  // local paths start with "/", the rest are dummy CDN files
+  src: file.startsWith("/") ? file : `${base}${file}.jpg`,
+  alt: file.startsWith("/") ? `Product image ${index + 1}` : `Illustration ${index + 1} by AarzooAly`,
 }));
 
 export default bannerData;

@@ -9,7 +9,7 @@ import bannerData from "../../data/bannerdata";
 export default function Hero() {
   return (
     <>
-      <section className="container-fluid bg-light overflow-hidden py-5">
+      <section className="container-fluid overflow-hidden py-5">
         <div className="row justify-content-center">
           <motion.div
             className="col-12 col-lg-10 col-xl-8 px-4"
@@ -35,7 +35,7 @@ export default function Hero() {
                 stretch: 0,
                 depth: 100,
                 modifier: 1,
-                slideShadows: true,
+                // slideShadows: true,
               }}
               pagination={{ clickable: true }}
             >
