@@ -50,7 +50,7 @@ export default function Navbar() {
           </div>
         </div>
       </header>
-      <nav className="border-top border-bottom py-2">
+      <nav className="border-top border-bottom py-3">
         <div className="d-flex justify-content-center gap-4">
           <Link to={"/"} className="text-dark text-decoration-none nav-links">
             Home
