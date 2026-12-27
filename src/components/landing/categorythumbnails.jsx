@@ -1,63 +1,61 @@
 import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 
 const categories = [
   {
     id: 1,
     title: "Bottom Wear",
-    image: "/images/jack.jfif",
+    image: "/images/bottom-wear.webp",
     link: "/shop/bottom-wear",
   },
   {
     id: 2,
     title: "Jackets & Outerwear",
-    image: "/images/black-tee-front.png",
+    image: "/images/jackets-outerwear.webp",
     link: "/shop/jackets",
   },
   {
     id: 3,
     title: "Shirts & Tops",
-    image: "/images/jacket.png",
+    image: "/images/shirts-tops.webp",
     link: "/shop/shirts",
   },
   {
     id: 4,
     title: "Accessories",
-    image: "/images/shirt.png",
+    image: "/images/accessories-cap.webp",
     link: "/shop/accessories",
   },
 ];
 
 export default function CatThumbnail() {
   return (
-    <section className="container-fluid px-3 px-lg-5 py-5">
-      <div className="row g-4 align-items-start">
-        {categories.map((category, index) => (
-          <div
-            className={`col-6 col-lg-3 ${
-              index === 1 || index === 3 ? "mt-5" : ""
-            }`}
-            key={category.id}
-          >
-            <Link to={category.link} className="text-decoration-none text-dark">
-              <div className="position-relative overflow-hidden bg-dark">
+    <section className="container-fluid px-3 px-lg-5 py-4 py-lg-5">
+      <div className="row g-3 g-lg-4">
+        {categories.map((category) => (
+          <div className="col-6 col-lg-3" key={category.id}>
+            <Link
+              to={category.link}
+              className="text-decoration-none text-dark d-block"
+            >
+              <div
+                className="overflow-hidden"
+                style={{ aspectRatio: "2 / 2.5", backgroundColor: "#F8F8F8" }}
+              >
                 <img
                   src={category.image}
                   alt={category.title}
-                  className="w-100 d-block"
-                  style={{
-                    height: index === 1 || index === 3 ? "460px" : "390px",
-                    objectFit: "cover",
-                  }}
+                  className="w-100 h-100 object-fit-contain"
+                  loading="lazy"
                 />
-
-                <div
-                  className="position-absolute bottom-0 start-0 w-100 p-4 text-white"
-                  style={{
-                    background: "linear-gradient(transparent, rgba(0,0,0,0.7))",
-                  }}
-                >
-                  <h4 className="mb-0 fw-semibold">{category.title}</h4>
-                </div>
+              </div>
+              <div className="d-flex justify-content-between align-items-center pt-3">
+                <h6 className="mb-0 fw-semibold">{category.title}</h6>
+                <ArrowRight
+                  size={19}
+                  strokeWidth={1.5}
+                  className="flex-shrink-0 text-secondary"
+                />
               </div>
             </Link>
           </div>
