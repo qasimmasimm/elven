@@ -6,7 +6,7 @@ const categories = [
     id: 1,
     title: "Bottom Wear",
     image: "/images/bottom-wear.webp",
-    link: "/shop/bottom-wear",
+    link: "/shop/trousers",
   },
   {
     id: 2,
@@ -18,7 +18,7 @@ const categories = [
     id: 3,
     title: "Shirts & Tops",
     image: "/images/shirts-tops.webp",
-    link: "/shop/shirts",
+    link: "/shop/quarter-zips",
   },
   {
     id: 4,
