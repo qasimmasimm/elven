@@ -2,7 +2,7 @@ import ProductCard from "../productcard";
 
 export default function Featured() {
   return (
-    <section className="py-5 ">
+    <section className="py-5 mx-2">
       <div className="d-flex align-items-center gap-3 px-2 mb-3">
         <span className="flex-grow-1 border-top" />
         <h2
