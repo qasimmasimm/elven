@@ -658,11 +658,29 @@ export default function Wardrobe({
       <div className="rr-bg" aria-hidden="true" />
 
       {(eyebrow || heading) && (
-        <header className="rr-header">
-          {eyebrow && <p className="rr-eyebrow">{eyebrow}</p>}
-          {heading && <h2 className="rr-heading">{heading}</h2>}
-        </header>
-      )}
+  <header className="rr-header px-3 px-md-4 mb-3">
+    {eyebrow && (
+      <p
+        className="rr-eyebrow text-center text-uppercase text-secondary mb-2"
+        style={{ fontSize: "0.65rem", letterSpacing: "0.2em" }}
+      >
+        {eyebrow}
+      </p>
+    )}
+    {heading && (
+      <div className="d-flex align-items-center gap-3">
+        <span className="flex-grow-1 border-top" />
+        <h2
+          className="rr-heading m-0 text-uppercase fw-normal text-center"
+          style={{ fontSize: "1.15rem", letterSpacing: "0.22em" }}
+        >
+          {heading}
+        </h2>
+        <span className="flex-grow-1 border-top" />
+      </div>
+    )}
+  </header>
+)}
 
       <div
         ref={stageRef}
