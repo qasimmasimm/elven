@@ -25,7 +25,7 @@ export default function ProductCard() {
               <div className="card h-100 rounded-0 border-0 bg-transparent text-dark">
                 <div
                   className="w-100 overflow-hidden"
-                  style={{ aspectRatio: "3 / 4.2", backgroundColor: "#eef0f3" }}
+                  style={{ aspectRatio: "3 / 4.7", backgroundColor: "#eef0f3" }}
                 >
                   <img
                     src={product.images?.[0]}

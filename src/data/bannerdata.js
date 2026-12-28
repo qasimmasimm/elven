@@ -1,6 +1,4 @@
-const files = [
-  "/images/banner1.png",
-];
+const files = ["/images/banner1.png", "/images/banner2.png"];
 
 const bannerData = files.map((file, index) => ({
   id: index + 1,
