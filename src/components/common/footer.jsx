@@ -33,7 +33,6 @@ const footerLinks = {
     { name: "Accessories", path: "/shop/accessories" },
   ],
   support: [
-    { name: "My Cart", path: "/cart" },
     { name: "FAQs", path: "/faq" },
     { name: "Shipping", path: "/shipping" },
     { name: "Privacy Policy", path: "/privacy" },
@@ -58,35 +57,6 @@ export default function Footer() {
             <p className="text-white-50 mb-4" style={{ maxWidth: "350px" }}>
               Refined essentials. Timeless design. Made for the modern wardrobe.
             </p>
-            <div className="d-flex gap-3 mb-5">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.name}
-                  href={social.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  aria-label={social.name}
-                  className="border border-secondary rounded-circle d-flex align-items-center justify-content-center"
-                  style={{ width: "42px", height: "42px" }}
-                >
-                  <img src={social.icon} alt="" width="17" height="17" />
-                </a>
-              ))}
-            </div>
-            <div className="d-flex flex-column gap-3 text-white-50">
-              <div className="d-flex align-items-center gap-3">
-                <Mail size={17} />
-                <span>your-email@example.com</span>
-              </div>
-              <div className="d-flex align-items-center gap-3">
-                <Phone size={17} />
-                <span>Your Contact Number</span>
-              </div>
-              <div className="d-flex align-items-center gap-3">
-                <MapPin size={17} />
-                <span>Pakistan</span>
-              </div>
-            </div>
           </div>
           <div className="col-4 col-lg-2">
             <h6 className="text-uppercase mb-4 fw-semibold">Menu</h6>
@@ -131,23 +101,10 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="border-top border-secondary py-4">
-          <div className="d-flex justify-content-between align-items-center flex-wrap gap-3">
-            <p className="text-white-50 mb-0">
-              Discover a more refined everyday wardrobe.
-            </p>
-            <Link
-              to="/shop"
-              className="btn btn-light rounded-pill px-4 py-2 d-flex align-items-center gap-2"
-            >
-              Explore Collection
-              <ArrowUpRight size={17} />
-            </Link>
-          </div>
-        </div>
         <div className="d-flex justify-content-between align-items-center flex-wrap gap-3 py-4 border-top border-secondary">
-          <p className="text-white-50 small mb-0">
-            &copy; {new Date().getFullYear()} ELVEN. All rights reserved.
+          <p className="text-light small mb-0">
+            &copy; {new Date().getFullYear()} ELVEN. Designed & Develop by{" "}
+            <b>Muhammad Qasim</b>.
           </p>
           <div className="d-flex gap-4">
             <Link
