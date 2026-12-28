@@ -1,15 +1,14 @@
 import { Link } from "react-router-dom";
 import { normalproducts } from "../data/productsdatanormal";
 
-export default function ProductCard() {
-  const items = normalproducts.slice(0, 8);
+export default function ProductCard({ products = normalproducts.slice(0, 8) }) {
   return (
     <div className="container-fluid" style={{ paddingInline: "5px" }}>
       <div
         className="row row-cols-2 row-cols-md-4"
         style={{ "--bs-gutter-x": "10px", "--bs-gutter-y": "16px" }}
       >
-        {items.map((product) => {
+        {products.map((product) => {
           const hasDiscount = Number(product.discount) > 0;
           const discountedPrice = hasDiscount
             ? Math.round(

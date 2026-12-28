@@ -27,8 +27,8 @@ const footerLinks = {
     { name: "Our Collections", path: "/shop" },
   ],
   shop: [
-    { name: "Quarter Zips", path: "/shop/quarter-zips" },
-    { name: "Trousers", path: "/shop/trousers" },
+    { name: "Shirts & Top", path: "/shop/top" },
+    { name: "Trousers", path: "/shop/bottom" },
     { name: "Jackets", path: "/shop/jackets" },
     { name: "Accessories", path: "/shop/accessories" },
   ],

@@ -3,6 +3,7 @@ import {Route,Routes} from 'react-router-dom'
 const Layout=lazy(()=>import("./layout/layout"));
 const Home=lazy(()=>import("./pages/home"));
 const ProductDetail=lazy(()=>import("./components/productdetails"));
+const Category=lazy(()=>import("./components/categories"));
 
 function App() {
 
@@ -13,6 +14,7 @@ function App() {
         <Route path="/" element={<Layout/>}>
         <Route index element={<Home/>} />
         <Route path="/product/:id" element={<ProductDetail/>} />
+        <Route path="/shop/:cat" element={<Category/>} />
         </Route>
       </Routes>
     </Suspense>

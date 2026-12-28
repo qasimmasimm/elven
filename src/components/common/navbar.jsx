@@ -88,8 +88,8 @@ export default function Navbar() {
         <div className="d-flex justify-content-center flex-wrap gap-3 gap-md-4 px-3">
           {[
             { to: "/", label: "Home" },
-            { to: "/shop", label: "Our Collection" },
-            { to: "/shop/new", label: "New Arrivals" },
+            { to: "/shop/all", label: "Our Collection" },
+            { to: "/shop/new-arrivals", label: "New Arrivals" },
             { to: "/about", label: "About" },
             { to: "/contact", label: "Contact" },
           ].map((item) => (
