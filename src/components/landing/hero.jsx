@@ -8,7 +8,7 @@ export default function Hero() {
       <Carousel indicators controls interval={3000} pause="hover">
         {bannerData.map((banner) => (
           <Carousel.Item key={banner.id}>
-            <Link to="/shop" className="d-block">
+            <Link to="/shop/all" className="d-block">
               <img
                 src={banner.src}
                 alt={banner.alt}

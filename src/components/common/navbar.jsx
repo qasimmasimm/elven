@@ -1,6 +1,29 @@
 import { Search, UserRound, ShoppingBag } from "lucide-react";
 import { Link } from "react-router-dom";
 
+function SearchBar({ className = "" }) {
+  return (
+    <form
+      className={`position-relative w-100 ${className}`}
+      onSubmit={(e) => e.preventDefault()}
+    >
+      <input
+        type="search"
+        className="form-control rounded-3 pe-5 border-dark-subtle search-input "
+        placeholder="Search products..."
+        aria-label="Search products"
+      />
+      <button
+        type="submit"
+        className="btn position-absolute top-50 end-0 translate-middle-y border-0 text-dark"
+        aria-label="Search"
+      >
+        <Search size={17} strokeWidth={1.6} />
+      </button>
+    </form>
+  );
+}
+
 export default function Navbar() {
   return (
     <>
@@ -11,40 +34,27 @@ export default function Navbar() {
       </section>
 
       <header className="container-fluid px-3 px-md-5 py-3 bg-white">
-        <div className="row align-items-center g-2">
-          <div className="col-4">
-            <Link to="/" className="d-inline-block">
-              <img
-                src="/images/elven-navbar.webp"
-                alt="Elven Mens Wear"
-                style={{ width: "140px", height: "auto" }}
-                className="d-block"
-              />
-            </Link>
+        <div className="d-flex align-items-center justify-content-between gap-3 gap-lg-4">
+          <Link
+            to="/"
+            className="d-inline-flex align-items-center flex-shrink-0"
+          >
+            <img
+              src="/images/elven-navbar.webp"
+              alt="Elven Mens Wear"
+              style={{ width: "140px", height: "auto" }}
+              className="d-block"
+            />
+          </Link>
+
+          <div
+            className="d-none d-md-flex flex-grow-1"
+            style={{ maxWidth: "520px" }}
+          >
+            <SearchBar />
           </div>
 
-          <div className="col-4 d-none d-md-block">
-            <form
-              className="position-relative"
-              onSubmit={(e) => e.preventDefault()}
-            >
-              <input
-                type="search"
-                className="form-control rounded-0 pe-5 border-dark-subtle"
-                placeholder="Search products..."
-                aria-label="Search products"
-              />
-              <button
-                type="submit"
-                className="btn position-absolute top-50 end-0 translate-middle-y border-0 text-dark"
-                aria-label="Search"
-              >
-                <Search size={17} strokeWidth={1.6} />
-              </button>
-            </form>
-          </div>
-
-          <div className="col-8 col-md-4 d-flex justify-content-end align-items-center gap-3">
+          <div className="d-flex align-items-center gap-3 flex-shrink-0">
             <Link
               to="/account"
               className="text-dark p-1 d-inline-flex align-items-center"
@@ -60,27 +70,10 @@ export default function Navbar() {
               <ShoppingBag size={20} strokeWidth={1.6} />
             </Link>
           </div>
+        </div>
 
-          <div className="col-12 d-md-none mt-2">
-            <form
-              className="position-relative"
-              onSubmit={(e) => e.preventDefault()}
-            >
-              <input
-                type="search"
-                className="form-control rounded-0 pe-5 border-dark-subtle"
-                placeholder="Search products..."
-                aria-label="Search products"
-              />
-              <button
-                type="submit"
-                className="btn position-absolute top-50 end-0 translate-middle-y border-0 text-dark"
-                aria-label="Search"
-              >
-                <Search size={17} strokeWidth={1.6} />
-              </button>
-            </form>
-          </div>
+        <div className="d-md-none mt-2">
+          <SearchBar />
         </div>
       </header>
 
@@ -89,14 +82,13 @@ export default function Navbar() {
           {[
             { to: "/", label: "Home" },
             { to: "/shop/all", label: "Our Collection" },
-            { to: "/shop/new-arrivals", label: "New Arrivals" },
             { to: "/about", label: "About" },
             { to: "/contact", label: "Contact" },
           ].map((item) => (
             <Link
               key={item.to}
               to={item.to}
-              className="text-dark text-decoration-none text-uppercase"
+              className="text-dark text-decoration-none text-uppercase nav-links"
               style={{ fontSize: "0.75rem", letterSpacing: "0.14em" }}
             >
               {item.label}

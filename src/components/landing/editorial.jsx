@@ -64,21 +64,23 @@ export default function Editorial() {
               Build Your Capsule Before Drops Sell Out
             </h3>
           </div>
-          <div className="col-12 col-lg-auto d-flex flex-wrap gap-2">
+          <div className="col-12 col-lg-auto d-flex flex-wrap align-items-center gap-4 gap-md-5">
             <Link
-              to="/shop/new"
-              className="btn btn-dark rounded-0 text-uppercase px-4 py-2 d-inline-flex align-items-center gap-2"
+              to="/shop/all"
+              className="d-inline-flex align-items-center gap-2 text-uppercase text-dark text-decoration-none border-bottom border-dark pb-2 fw-medium"
               style={{ fontSize: "0.75rem", letterSpacing: "0.16em" }}
             >
-              <span>Explore New Arrivals</span>
+              <span>Explore Collection</span>
               <ArrowRight size={16} strokeWidth={1.6} />
             </Link>
+
             <Link
               to="/wardrobe"
-              className="btn btn-outline-dark rounded-0 text-uppercase px-4 py-2"
+              className="d-inline-flex align-items-center gap-2 text-uppercase text-dark text-decoration-none border-bottom border-dark-subtle pb-2 fw-medium"
               style={{ fontSize: "0.75rem", letterSpacing: "0.16em" }}
             >
-              View Wardrobe
+              <span>View Wardrobe</span>
+              <ArrowRight size={16} strokeWidth={1.6} />
             </Link>
           </div>
         </div>

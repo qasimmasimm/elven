@@ -28,7 +28,6 @@ export default function Category() {
             {filteredProducts.length === 1 ? "item" : "items"}
           </div>
         </div>
-
         <div className="d-flex flex-wrap gap-2">
           <Link
             to="/shop/all"
