@@ -41,7 +41,7 @@ export default function Editorial() {
             </p>
 
             <Link
-              to="/shop"
+              to="/shop/all"
               className="d-inline-flex align-items-center gap-2 text-uppercase text-dark text-decoration-none border-bottom border-dark pb-2 fw-medium"
               style={{ fontSize: "0.78rem", letterSpacing: "0.18em" }}
             >
